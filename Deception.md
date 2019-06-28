@@ -1,4 +1,5 @@
 **[In progress]**
+
 In this page we describe the notions of deception.
 In particular, we review what are the major source of hardness for evolutionary computation and why deception is one of the most difficult to address. 
 
