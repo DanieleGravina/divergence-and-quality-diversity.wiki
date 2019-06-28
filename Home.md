@@ -1,4 +1,4 @@
-**This a work in progress**
+[**This a work in progress**]
 
 **Welcome to the divergence and quality diversity wiki!**
 
