@@ -14,3 +14,5 @@ Novelty search (NS) (Lehman and Stanley, 2011a) differs from previous approaches
 
 The novelty score is computed through as the average distance with the _n_ closest individuals in the current population or an archive of novel solutions. In every generation, individuals with a novelty score above a fluctuating threshold are added to a novelty archive which persists throughout the evolutionary run. The distance _d_, which is used to assess the novelty score as well as what constitutes an individual’s closest neighbors, is based on the difference of behaviors (rather than genotypes) between individuals. This allows novelty search to explore a diverse set of behaviors without explicitly favoring behaviors closer to the desired behavior, i.e., the solution of a problem.
 
+![](http://gravinadaniele.com/wp-content/uploads/2019/07/novelty_scheme.png)
+
